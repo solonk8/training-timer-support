@@ -1,0 +1,12 @@
+:root {
+  color-scheme: light dark;
+  font-family: -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  line-height: 1.6;
+}
+body { margin: 0; }
+main { max-width: 43rem; margin: auto; padding: 2rem 1.25rem 4rem; }
+h1, h2 { line-height: 1.2; }
+h1 { margin: 1.6rem 0; }
+h2 { margin: 2rem 0 .65rem; font-size: 1.3rem; }
+p { margin: .65rem 0; }
+a { color: LinkText; text-underline-offset: .2em; }
